@@ -2,7 +2,7 @@
 
 <!-- doc metadata
 built from github.com/QYVORA/qyvora-amina  (Go; binary v0.1.0 baseline)
-shared terminal: qyvora-tui retired in this release (per-tool TUI excluded from builds)
+CLI mode: one-shot CLI only (no TUI, no qyvora-tui dependency — Decision D1, 2026-12-19)
 doc updated: 2026-10-03
 -->
 
